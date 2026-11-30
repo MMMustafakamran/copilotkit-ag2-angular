@@ -201,6 +201,7 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'frontend/doc-verbatim/a2ui/a2ui-definitions.ts', startLine: 1, endLine: 16 },
       { filePath: 'frontend/doc-verbatim/a2ui/a2ui-catalog.ts', startLine: 1, endLine: 11 },
+      { filePath: 'frontend/src/app/app.routes.ts', startLine: 39, endLine: 52 }, // the A2UI route with the ADDED basicCatalog
       { filePath: 'frontend/src/app/app.config.ts', startLine: 1, endLine: 50 },
     ],
     prompt: 'Show me a flight from SFO to JFK on United for $320 using one of your catalog components.',

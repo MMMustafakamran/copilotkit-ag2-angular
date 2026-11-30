@@ -39,9 +39,9 @@ export const routes: Routes = [
   {
     path: 'a2ui/demo',
     loadComponent: () => import('./pages/demos-genui').then((m) => m.A2uiPageDemo),
-    // ADDED: A2UI page only. Its catalog: productCatalog is never defined (doc-verbatim/a2ui/); the
-    // Copilot Runtime page's 2ui: { catalog: basicCatalog } is used instead, with the page's own
-    // ecovery options. Route-scoped, so no other page gets a catalog the doc never gives it.
+    // ADDED: A2UI page only. Its `catalog: productCatalog` is never defined (doc-verbatim/a2ui/); the
+    // Copilot Runtime page's `a2ui: { catalog: basicCatalog }` is used instead, with the page's own
+    // `recovery` options. Route-scoped, so no other page gets a catalog the doc never gives it.
     providers: [
       provideCopilotKit({
         runtimeUrl: 'http://localhost:8410/api/copilotkit', // CHANGED: runtime port 8410 (doc: /api/copilotkit, same origin)

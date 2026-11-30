@@ -31,7 +31,12 @@
     "Note: the backend step is only a callout; the AG2 agent and the Node runtime server are on other pages."
    ],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-01-Quickstart",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "prebuilt-components",
@@ -44,7 +49,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-02-PrebuiltComponents",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "multimodal-attachments",
@@ -57,7 +67,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-03-MultimodalAttachments",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "voice",
@@ -70,10 +85,15 @@
    "status": "✅",
    "findings": [],
    "notes": [
-    "Note: the voice setup link goes to the generic Voice page (Next.js route only)."
+    "Note: the backend setup it links to is the generic Voice page, which only shows a Next.js route."
    ],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-04-Voice",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "clf-css",
@@ -86,7 +106,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-05-ClfCss",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "clf-slots",
@@ -99,7 +124,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-06-ClfSlots",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "clf-headless-ui",
@@ -112,7 +142,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-07-ClfHeadlessUi",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "threads-drawer",
@@ -125,7 +160,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-08-ThreadsDrawer",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "headless-threads",
@@ -138,10 +178,15 @@
    "status": "✅",
    "findings": [],
    "notes": [
-    "Note: needs CopilotKit Intelligence on the runtime; the page doesn't say so."
+    "Note: the thread list only fills on an Intelligence-backed runtime, which the page never mentions."
    ],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-09-HeadlessThreads",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "frontend-tools",
@@ -154,7 +199,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-10-FrontendTools",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "gen-ui-tool-based",
@@ -167,7 +217,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-11-GenUiToolBased",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "gen-ui-tool-rendering",
@@ -180,7 +235,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-12-GenUiToolRendering",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "a2ui",
@@ -193,10 +253,15 @@
    "status": "✅",
    "findings": [],
    "notes": [
-    "Note: productCatalog is never defined; basicCatalog from the Copilot Runtime page works."
+    "Note: the page's catalog is never defined; the harness uses basicCatalog from the Copilot Runtime page (not yet probed)."
    ],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-13-A2ui",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "mcp-apps",
@@ -206,8 +271,13 @@
    "child": true,
    "docPath": "generative-ui/mcp-apps",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Issue: only provideMCPApps() is shown; no MCP server or runtime mcpApps setup, so no app can render."
+   ],
    "probed": false,
    "links": []
   },
@@ -242,7 +312,7 @@
     1
    ],
    "notes": [
-    "Issue: the agent never sees state set with agent.setState; no AG2 code shows how to read it."
+    "Issue: only the Angular side is shown; no AG2 agent code reads what the app writes with setState."
    ],
    "probed": false,
    "links": []
@@ -258,7 +328,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-17-AgentReadonly",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "human-in-the-loop",
@@ -271,7 +346,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-18-HitlOverview",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "use-interrupt",
@@ -322,7 +402,12 @@
    "status": "✅",
    "findings": [],
    "probed": false,
-   "links": []
+   "links": [
+    {
+     "clip": "AG2-angular-21-WebMcp",
+     "loom": null
+    }
+   ]
   },
   {
    "id": "multi-agent-subagents",
