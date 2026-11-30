@@ -5,7 +5,7 @@
 #   8410 Copilot Runtime (frontend/server.ts; doc: 8200), /threads mount with CopilotKit Intelligence
 #   4310 ng serve (doc: 4200)
 #   4311 ng serve for frontend-headless/ (Headless UI page only: a package mismatch can break its compile,
-#        FINDINGS.md minor notes, so it runs apart and the other pages still build)
+#        FINDINGS.md #7, so it runs apart and the other pages still build)
 # Keys: backend/.env (OPENAI_API_KEY), frontend/.env.intelligence (CPK_INTELLIGENCE_API_KEY); see .env.example.
 cd "$(dirname "$0")"
 mkdir -p logs

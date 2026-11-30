@@ -157,7 +157,7 @@ export const runSlotsAction: PageActionHandler = async (page, config, _root, ctx
 /** Headless UI: type in the hand-written textarea, click Send, the reply appears as an article. */
 export const runHeadlessUiAction: PageActionHandler = async (page, config, _root, ctx) => {
   // HARNESS: the demo lives in its own app, frontend-headless/ (:4311), so a compile break there
-  // (FINDINGS.md minor notes) cannot take the other pages down; with no composer on screen the take fails here.
+  // (FINDINGS.md #7) cannot take the other pages down; with no composer on screen the take fails here.
   await sleep(4000);
   const sent = await sendPrompt(page, config.prompt, {
     timeoutMs: 15000,

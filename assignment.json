@@ -139,14 +139,14 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    7
+   ],
    "probed": false,
-   "links": [
-    {
-     "clip": "AG2-angular-07-ClfHeadlessUi",
-     "loom": null
-    }
+   "links": [],
+   "notes": [
+    "Issue: runAgent({ agent }) fails ng serve compile (TS2739 AbstractAgent), angular and core ship different ag-ui versions."
    ]
   },
   {

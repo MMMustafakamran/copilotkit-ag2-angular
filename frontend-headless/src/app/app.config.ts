@@ -1,6 +1,6 @@
 // HARNESS: own Angular app for the Headless UI page only. Its verbatim code can fail `ng serve`
 // (TS2739 AbstractAgent when @copilotkit/angular's pinned @ag-ui/client differs from the one
-// @copilotkit/core uses; FINDINGS.md minor notes), which would stop the whole main frontend from
+// @copilotkit/core uses; FINDINGS.md #7), which would stop the whole main frontend from
 // compiling. Isolated so the other pages can film; nothing here is patched.
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideRouter } from '@angular/router';

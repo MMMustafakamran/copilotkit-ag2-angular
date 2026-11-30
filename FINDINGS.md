@@ -37,10 +37,16 @@ Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.85.0 (`@copilotkit/c
 - **Doc:** "Add `provideMCPApps()` from `@copilotkit/angular/mcp-apps` when an MCP server returns an interactive app resource." The page shows only `provideMCPApps()`; which MCP server to run and the runtime's `mcpApps: { servers: [...] }` (shown on the Copilot Runtime guide with a placeholder `http://localhost:3108/mcp`) are left to the reader.
 - **Expected:** with the page's setup the agent has no MCP server, so no app resource comes back and nothing renders; the agent answers in text.
 
+### [Headless UI](https://docs.copilotkit.ai/angular/ag2/custom-look-and-feel/headless-ui)
+**#7 The page's headless chat does not compile with `ng serve` on today's packages.**
+- **Doc:** `await this.copilotKit.core.runAgent({ agent });` (agent from `injectAgentStore('default')`), with the quickstart's `npm install @copilotkit/angular @angular/cdk @copilotkit/runtime`.
+- **Error:** `TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries` at the `runAgent` line (`headless-chat.component.ts:63`); "Application bundle generation failed" and `ng serve` never serves the app.
+- Cause: `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2, while `@copilotkit/core` (now 1.90.2) uses `@ag-ui/client` 1.0.5, so the agent type comes from two copies.
+- Harness: the page runs in its own app (`frontend-headless/`, :4311, doc install line only, unpatched) so the compile error can't take the other pages down.
+
 ## Minor notes
 
 - Quickstart: "Connect the selected agent backend" is only a callout. No AG2 agent and no Angular runtime server are on the page; the agent shape is on the AG2 quickstart (`run_ag_ui.py`, `new HttpAgent({ url: "http://localhost:8000/chat" })`) and the Node listener on the standalone Angular quickstart. The Copilot Runtime guide's "For Express, NestJS, or plain Node.js HTTP variants, see the quickstart" links back to this page. The install step never adds `@ag-ui/client` (needed for `HttpAgent`).
-- Headless UI: kept in its own app (`frontend-headless/`) because a mismatch between the `@ag-ui/client` that `@copilotkit/angular` pins and the one `@copilotkit/core` uses can make `this.copilotKit.core.runAgent({ agent })` fail `ng serve` with `TS2739`; not yet probed on today's packages.
 - A2UI: `productCatalog`, `dynamicString`, `AcmeBadge`, `PanelComponent` are never defined (kept in `doc-verbatim/a2ui/`); `basicCatalog` from the Copilot Runtime page is used on the A2UI route instead (`ADDED:`, not yet probed).
 - Voice: the "Voice backend setup" link opens the generic /voice page, whose backend is a Next.js route only; `@copilotkit/voice` has no install step, and its `openai` 5 peer-requires zod 3 (ERESOLVE next to zod 4, needs `--legacy-peer-deps`). Transcription uses the package's default OpenAI transcription model, not the chat model.
 - Threads Drawer, Headless Threads: the list needs a CopilotKit Intelligence runtime, which neither page mentions; `selectedThreadId` (Headless Threads) is never defined.

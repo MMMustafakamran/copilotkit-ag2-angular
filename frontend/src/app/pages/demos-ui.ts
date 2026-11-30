@@ -52,7 +52,7 @@ export class ClfCssDemo {}
 export class ClfSlotsDemo {}
 
 // HARNESS: the Headless UI page's verbatim code can fail `ng serve` compile on a package mismatch
-// (FINDINGS.md minor notes), which would take the whole app down; it is isolated in
+// (FINDINGS.md #7), which would take the whole app down; it is isolated in
 // frontend-headless/ (ng serve :4311) so the other pages can film. This route only forwards there.
 @Component({
   selector: 'app-clf-headless-ui-demo',

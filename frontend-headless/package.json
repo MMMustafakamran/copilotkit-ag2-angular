@@ -2,7 +2,7 @@
   "name": "frontend-headless",
   "version": "0.0.0",
   "private": true,
-  "//": "HARNESS: Headless UI fails ng serve compile with today's packages (FINDINGS.md minor notes); isolated so other pages can film. Deps = Angular scaffold + the doc install line only (npm install @copilotkit/angular @angular/cdk @copilotkit/runtime), unpatched.",
+  "//": "HARNESS: Headless UI fails ng serve compile with today's packages (FINDINGS.md #7); isolated so other pages can film. Deps = Angular scaffold + the doc install line only (npm install @copilotkit/angular @angular/cdk @copilotkit/runtime), unpatched.",
   "scripts": {
     "start": "ng serve --port 4311"
   },
