@@ -1,0 +1,374 @@
+{
+ "framework": "AG2",
+ "ui": "angular",
+ "repo": "copilotkit-ag2-angular",
+ "docBase": "https://docs.copilotkit.ai/angular/ag2/",
+ "versions": {
+  "@copilotkit/angular": "0.6.0",
+  "@copilotkit/runtime": "1.85.0",
+  "@copilotkit/core": "1.85.0",
+  "@ag-ui/client": "1.0.4",
+  "@angular/core": "22.1.4",
+  "ag2": "1.4.0",
+  "ag-ui-protocol": "1.0.0"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Angular",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: the backend step is only a callout; the AG2 agent and the Node runtime server are on other pages."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "multimodal-attachments",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "voice",
+   "label": "Voice",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "voice",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: the voice setup link goes to the generic Voice page (Next.js route only)."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "clf-css",
+   "label": "CSS Customization",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/css",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "clf-slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "clf-headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: needs CopilotKit Intelligence on the runtime; the page doesn't say so."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "gen-ui-tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "gen-ui-tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "a2ui",
+   "label": "A2UI",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/a2ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: productCatalog is never defined; basicCatalog from the Copilot Runtime page works."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Open-ended",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "open-generative-ui",
+   "label": "Open Generative UI",
+   "kind": "guide",
+   "group": "Open-ended",
+   "child": true,
+   "docPath": "generative-ui/open-generative-ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: only the frontend opt-in is shown; nothing tells the runtime or agent to produce sandboxed UI."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: the agent never sees state set with agent.setState; no AG2 code shows how to read it."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/angular/human-in-the-loop/useInterrupt",
+   "reachable": "in-content",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: needs a backend that pauses, and no AG2 agent that interrupts is shown.",
+    "Linked from HITL Overview (framework-less Angular page)."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/angular/human-in-the-loop/headless",
+   "reachable": "in-content",
+   "status": "❌",
+   "findings": [
+    5
+   ],
+   "notes": [
+    "Issue: the ticketing agent is never shown or registered, and nothing interrupts.",
+    "Linked from HITL Overview (framework-less Angular page)."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "multi-agent-subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: the Angular delegation log is a fragment, the full frontend is React only, and the agent imports two modules no page shows."
+   ],
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "auth",
+   "label": "Authentication",
+   "kind": "guide",
+   "group": "Runtime",
+   "child": false,
+   "docPath": "auth",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "probed": false,
+   "links": []
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": false,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "probed": false,
+   "links": []
+  }
+ ]
+}

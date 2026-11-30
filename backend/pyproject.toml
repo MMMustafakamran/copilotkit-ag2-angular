@@ -1,0 +1,14 @@
+[project]
+name = "agent-server"
+version = "0.1.0"
+requires-python = ">=3.10,<3.15"
+# Doc (Sub-agents step 1; the AG2 quickstart's "Connect your own AG2 agent"): pip install "ag2[ag-ui,openai]>=1.1.2"
+dependencies = [
+    "ag2[ag-ui,openai]>=1.1.2",
+    # CHANGED: every agent file imports fastapi and needs a server to run it; the install line lists neither.
+    "fastapi",
+    "uvicorn",
+]
+
+[tool.uv]
+package = false

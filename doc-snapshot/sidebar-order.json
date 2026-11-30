@@ -1,0 +1,608 @@
+{
+ "root": "angular/ag2",
+ "savedAt": "2026-11-30",
+ "pages": [
+  {
+   "url": "/angular/ag2",
+   "name": "Quickstart",
+   "group": []
+  },
+  {
+   "url": "/angular/ag2/build-with-agents",
+   "name": "Build with agents",
+   "group": []
+  },
+  {
+   "url": "/angular/ag2/intelligence/overview",
+   "name": "Intelligence",
+   "group": []
+  },
+  {
+   "url": "/angular/ag2/prebuilt-components",
+   "name": "Prebuilt Components",
+   "group": [
+    "Basics",
+    "Chat"
+   ]
+  },
+  {
+   "url": "/angular/ag2/custom-look-and-feel/css",
+   "name": "CSS Customization",
+   "group": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ]
+  },
+  {
+   "url": "/angular/ag2/custom-look-and-feel/slots",
+   "name": "Slots (Subcomponents)",
+   "group": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ]
+  },
+  {
+   "url": "/angular/ag2/custom-look-and-feel/headless-ui",
+   "name": "Headless UI",
+   "group": [
+    "Basics",
+    "Chat",
+    "Custom Look and Feel"
+   ]
+  },
+  {
+   "url": "/angular/ag2/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": [
+    "Basics",
+    "Chat"
+   ]
+  },
+  {
+   "url": "/angular/ag2/voice",
+   "name": "Voice",
+   "group": [
+    "Basics",
+    "Chat"
+   ]
+  },
+  {
+   "url": "/angular/ag2/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": [
+    "Basics",
+    "Threads"
+   ]
+  },
+  {
+   "url": "/angular/ag2/headless-threads",
+   "name": "Headless Threads",
+   "group": [
+    "Basics",
+    "Threads"
+   ]
+  },
+  {
+   "url": "/angular/ag2/frontend-tools",
+   "name": "Frontend Tools",
+   "group": [
+    "Basics"
+   ]
+  },
+  {
+   "url": "/angular/ag2/generative-ui",
+   "name": "Overview",
+   "group": [
+    "Generative UI"
+   ]
+  },
+  {
+   "url": "/angular/ag2/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": [
+    "Generative UI",
+    "Controlled"
+   ]
+  },
+  {
+   "url": "/angular/ag2/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": [
+    "Generative UI",
+    "Controlled"
+   ]
+  },
+  {
+   "url": "/angular/ag2/generative-ui/a2ui",
+   "name": "A2UI",
+   "group": [
+    "Generative UI",
+    "Declarative"
+   ]
+  },
+  {
+   "url": "/angular/ag2/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": [
+    "Generative UI",
+    "Open-ended"
+   ]
+  },
+  {
+   "url": "/angular/ag2/generative-ui/open-generative-ui",
+   "name": "Open Generative UI",
+   "group": [
+    "Generative UI",
+    "Open-ended"
+   ]
+  },
+  {
+   "url": "/angular/ag2/shared-state",
+   "name": "Shared State",
+   "group": [
+    "Interactivity",
+    "Shared state"
+   ]
+  },
+  {
+   "url": "/angular/ag2/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": [
+    "Interactivity",
+    "Shared state"
+   ]
+  },
+  {
+   "url": "/angular/ag2/human-in-the-loop",
+   "name": "HITL Overview",
+   "group": [
+    "Interactivity",
+    "Human-in-the-loop"
+   ]
+  },
+  {
+   "url": "/angular/ag2/webmcp",
+   "name": "WebMCP",
+   "group": [
+    "Interactivity"
+   ]
+  },
+  {
+   "url": "/angular/ag2/multi-agent/subagents",
+   "name": "Sub-agents",
+   "group": [
+    "Agent capabilities"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/quickstart",
+   "name": "Quickstart",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/intelligence-platform",
+   "name": "Architecture",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/plans",
+   "name": "Plans",
+   "group": [
+    "Intelligence",
+    "Get started"
+   ]
+  },
+  {
+   "url": "/angular/ag2/AG-UI-Streams",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/bring-your-own-thread-system",
+   "name": "Bring your own thread system",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/server-side-runs",
+   "name": "Server-side runs",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/ag2/threads-import",
+   "name": "Add to Existing Threads",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/threads-explained",
+   "name": "Streams & Framework Threads",
+   "group": [
+    "Intelligence",
+    "Features",
+    "AG-UI Streams"
+   ]
+  },
+  {
+   "url": "/angular/ag2/learning",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Automatic Learning"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/learned-skills",
+   "name": "Skill delivery",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Automatic Learning"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/memories",
+   "name": "User Memories",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/trajectories",
+   "name": "Overview",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/captured-data",
+   "name": "Captured data",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/trajectories-reference",
+   "name": "API reference",
+   "group": [
+    "Intelligence",
+    "Features",
+    "Trajectories"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/standalone-collector",
+   "name": "Standalone collector",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/analytics",
+   "name": "Product Analytics",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/channels",
+   "name": "Channels",
+   "group": [
+    "Intelligence",
+    "Features"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/managed-intelligence-platform",
+   "name": "Cloud-hosted",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/self-hosting",
+   "name": "Self-hosted",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/self-hosting-ecs",
+   "name": "AWS ECS/Fargate",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/angular/ag2/intelligence/self-hosting-local",
+   "name": "Local evaluation",
+   "group": [
+    "Intelligence",
+    "Hosting"
+   ]
+  },
+  {
+   "url": "/angular/ag2/backend/copilot-runtime",
+   "name": "Copilot Runtime",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/backend/runtime-endpoints",
+   "name": "Runtime HTTP endpoints",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/backend/custom-agent",
+   "name": "Use any model router",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/backend/custom-ag-ui-agent",
+   "name": "Write your own AG-UI agent",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/backend/agent-runner",
+   "name": "AgentRunner and persistence",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/backend/message-history",
+   "name": "Message history",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/backend/self-managed-agents",
+   "name": "Self-managed agents",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/backend/ag-ui",
+   "name": "Connect AG-UI agents",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/runtime-server-adapter",
+   "name": "Deploy to any runtime",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/auth",
+   "name": "Authentication",
+   "group": [
+    "Backend",
+    "Runtime"
+   ]
+  },
+  {
+   "url": "/angular/ag2/deploy/agentcore",
+   "name": "AWS AgentCore",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/angular/ag2/deploy/aws-lambda",
+   "name": "AWS Lambda",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/angular/ag2/deploy/langsmith",
+   "name": "LangSmith Platform",
+   "group": [
+    "Backend",
+    "Deployment"
+   ]
+  },
+  {
+   "url": "/angular/ag2/inspector",
+   "name": "Inspector",
+   "group": [
+    "Backend",
+    "Debugging"
+   ]
+  },
+  {
+   "url": "/angular/ag2/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": [
+    "Backend",
+    "Debugging"
+   ]
+  },
+  {
+   "url": "/angular/ag2/concepts/architecture",
+   "name": "Architecture",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/angular/ag2/concepts/generative-ui-overview",
+   "name": "Generative UI",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/angular/ag2/concepts/oss-vs-enterprise",
+   "name": "Open source vs Intelligence",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/angular/ag2/agentic-protocols",
+   "name": "Agentic Protocols",
+   "group": [
+    "Learn",
+    "Concepts"
+   ]
+  },
+  {
+   "url": "/angular/ag2/agentic-protocols/ag-ui",
+   "name": "AG-UI",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/angular/ag2/agentic-protocols/ag-ui-middleware",
+   "name": "AG-UI Middleware",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/angular/ag2/agentic-protocols/mcp",
+   "name": "MCP",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/angular/ag2/agentic-protocols/a2a",
+   "name": "A2A",
+   "group": [
+    "Learn",
+    "Concepts",
+    "Agentic Protocols"
+   ]
+  },
+  {
+   "url": "/angular/ag2/contributing/code-contributions",
+   "name": "Code Contributions",
+   "group": [
+    "Other",
+    "Contributing"
+   ]
+  },
+  {
+   "url": "/angular/ag2/contributing/docs-contributions",
+   "name": "Documentation Contributions",
+   "group": [
+    "Other",
+    "Contributing"
+   ]
+  },
+  {
+   "url": "/angular/ag2/troubleshooting",
+   "name": "Troubleshooting Angular apps",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/angular/ag2/troubleshooting/common-issues",
+   "name": "Common Copilot Issues",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/angular/ag2/troubleshooting/debug-mode",
+   "name": "Debug Mode",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/angular/ag2/troubleshooting/event-inspector",
+   "name": "AG-UI Event Inspector",
+   "group": [
+    "Other",
+    "Troubleshooting"
+   ]
+  },
+  {
+   "url": "/angular/ag2/telemetry",
+   "name": "Open-source telemetry",
+   "group": [
+    "Other"
+   ]
+  },
+  {
+   "url": "/angular/ag2/community-frameworks",
+   "name": "Community frameworks",
+   "group": [
+    "Other"
+   ]
+  }
+ ]
+}
