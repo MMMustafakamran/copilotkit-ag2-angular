@@ -769,7 +769,7 @@ jobs:
                 "| page | result | HTTP | secs | first problem |", "|---|---|---|---|---|"]
           order = {"error": 0, "unreadable": 0, "skipped": 1, "loaded": 2}
           for r in sorted(rows, key=lambda r: (order.get(r.get("result"), 0), r.get("id", ""))):
-              md.append(f"| {r.get('id')} | {r.get('result')} | {r.get('http') or '-'} | {r.get('secs')} | {cell((r.get('problems') or [''])[0])} |")
+              md.append(f"| {r.get('id')} | {r.get('result')} | {r.get('http') or '-'} | {r.get('secs')} | {cell((r.get('problems') or [''])[0])}{' (+%d more)' % (len(r.get('problems') or []) - 1) if len(r.get('problems') or []) > 1 else ''} |")
           Path("out/smoke/smoke-summary.md").write_text(chr(10).join(md) + chr(10), encoding="utf-8")
           PY
           cat out/smoke/smoke-summary.md >> "$GITHUB_STEP_SUMMARY"
